@@ -1,0 +1,7 @@
+{
+  "name": "lbb-spike-market",
+  "owner": { "name": "LearnByBuilding" },
+  "plugins": [
+    { "name": "lbb-spike", "source": "./plugins/lbb-spike", "description": "Throwaway test of plugin behaviour in Claude Desktop" }
+  ]
+}
